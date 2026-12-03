@@ -103,4 +103,4 @@ At runtime, the app creates `web_storage/uploads/` and `web_storage/outputs/`. T
 
 ## License
 
-No license has been selected for this project yet. Add a license before redistributing the code or accepting external contributions.
+This project is released under the [MIT License](LICENSE). See the license file for permissions and conditions.
