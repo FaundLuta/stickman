@@ -1,0 +1,24 @@
+# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local configuration and editor files
+.env
+.env.*
+!.env.example
+.vscode/
+
+# Runtime uploads, exports, and logs
+web_storage/*
+stickman_mocap.log
+*.log
+
+# Downloaded MediaPipe model (about 30 MB; fetched automatically when needed)
+pose_landmarker.task
+
+# Common local and operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini

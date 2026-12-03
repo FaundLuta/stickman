@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f8f5" />
+    <meta
+      name="description"
+      content="Turn real movement into glowing, beat-synced stickman animation with AI Mocap Studio."
+    />
+    <title>Mocap Studio — movement, reimagined</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#top" aria-label="Mocap Studio home">
+          <span class="brand-mark" aria-hidden="true"
+            ><i></i><i></i><i></i
+          ></span>
+          <span>mocap<span class="brand-light">studio</span></span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="#how-it-works">How it works</a>
+          <a href="#studio">The studio</a>
+          <a href="#about">About</a>
+        </nav>
+        <a class="nav-cta" href="#studio"
+          >Try it free <span aria-hidden="true">↗</span></a
+        >
+      </header>
+
+      <main id="top">
+        <section class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow">
+              <span class="eyebrow-dot"></span> YOUR MOVEMENT, MADE MAGIC
+            </div>
+            <h1>Every move has<br />a little <span>more life.</span></h1>
+            <p class="hero-subtitle">
+              Turn any video into a luminous, beat-synced stickman animation.
+              Your creativity does the moving. AI takes it from there.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-dark" href="#studio"
+                >Make your first animation <span aria-hidden="true">↗</span></a
+              >
+              <a class="text-link" href="#how-it-works"
+                >See how it works <span aria-hidden="true">↓</span></a
+              >
+            </div>
+            <div class="hero-proof">
+              <div class="avatar-stack" aria-hidden="true">
+                <span>✦</span><span>◉</span><span>〰</span>
+              </div>
+              <span>Made for movement people</span
+              ><span class="proof-divider">·</span><span>Free to try</span>
+            </div>
+          </div>
+          <div
+            class="hero-art"
+            aria-label="Colorful illustration of a stick figure in motion"
+          >
+            <div class="art-glow"></div>
+            <div class="art-orbit orbit-one"></div>
+            <div class="art-orbit orbit-two"></div>
+            <div class="art-sun"></div>
+            <div class="art-floor"></div>
+            <svg
+              class="hero-figure"
+              viewBox="0 0 310 420"
+              fill="none"
+              role="img"
+              aria-label="Glowing motion-capture stick figure"
+            >
+              <defs>
+                <linearGradient
+                  id="line"
+                  x1="60"
+                  y1="24"
+                  x2="245"
+                  y2="392"
+                  gradientUnits="userSpaceOnUse"
+                >
+                  <stop stop-color="#fff" />
+                  <stop offset=".42" stop-color="#8ce5dc" />
+                  <stop offset="1" stop-color="#3f73e9" />
+                </linearGradient>
+                <filter
+                  id="softGlow"
+                  x="-80%"
+                  y="-80%"
+                  width="260%"
+                  height="260%"
+                >
+                  <feGaussianBlur stdDeviation="7" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+              <g
+                stroke="url(#line)"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                filter="url(#softGlow)"
+              >
+                <circle cx="158" cy="61" r="29" stroke-width="6" />
+                <path
+                  d="M153 95 138 203 194 228M143 127 79 168 48 135M144 130 209 154 255 119M138 203 93 284 54 361M140 205 197 284 243 348"
+                  stroke-width="7"
+                />
+                <circle cx="138" cy="203" r="5" fill="#d5fff7" stroke="none" />
+                <circle cx="143" cy="127" r="5" fill="#d5fff7" stroke="none" />
+                <circle cx="209" cy="154" r="5" fill="#d5fff7" stroke="none" />
+                <circle cx="93" cy="284" r="5" fill="#d5fff7" stroke="none" />
+                <circle cx="197" cy="284" r="5" fill="#d5fff7" stroke="none" />
+              </g>
+            </svg>
+            <div class="art-spark spark-a">✳</div>
+            <div class="art-spark spark-b">✦</div>
+            <div class="art-spark spark-c">·</div>
+            <div class="art-caption">
+              <span class="caption-pulse"></span> IN MOTION <span>01:24</span>
+            </div>
+            <div class="art-note">
+              a little rhythm<br />goes a long way <span>↗</span>
+            </div>
+          </div>
+          <div class="hero-bottomline">
+            <span>FROM A SIMPLE CLIP</span><span class="line-dash"></span
+            ><span>TO SOMETHING ALIVE</span
+            ><span class="hero-index">01 — 03</span>
+          </div>
+        </section>
+
+        <section class="marquee-strip" aria-label="Features">
+          <div class="marquee-inner">
+            <span>POSE TRACKING</span><b>✳</b><span>BEAT-SYNCED MOTION</span
+            ><b>✳</b><span>GLOWING SKELETONS</span><b>✳</b
+            ><span>YOUR NEXT CREATIVE TOOL</span><b>✳</b
+            ><span>POSE TRACKING</span><b>✳</b><span>BEAT-SYNCED MOTION</span>
+          </div>
+        </section>
+
+        <section class="studio-section" id="studio">
+          <div class="section-heading">
+            <div>
+              <div class="eyebrow">
+                <span class="eyebrow-dot"></span> THE CREATIVE STUDIO
+              </div>
+              <h2>Make something<br /><span>that moves you.</span></h2>
+            </div>
+            <p>
+              Drop in a clip. Choose your look. Let the motion do its thing.
+            </p>
+          </div>
+
+          <div class="studio-card">
+            <div class="studio-main">
+              <div class="studio-topline">
+                <div>
+                  <span class="live-dot"></span
+                  ><span id="status-text">STUDIO READY</span>
+                </div>
+                <span class="studio-id"
+                  >SESSION <span id="session-id">— — —</span></span
+                >
+              </div>
+              <div
+                class="upload-area"
+                id="drop-zone"
+                tabindex="0"
+                role="button"
+                aria-label="Choose a video to upload"
+              >
+                <input
+                  id="video-input"
+                  type="file"
+                  accept="video/mp4,video/quicktime,video/x-msvideo,video/webm,.mp4,.mov,.avi,.webm"
+                  hidden
+                />
+                <div class="upload-icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M5 14.5v3A2.5 2.5 0 0 0 7.5 20h9a2.5 2.5 0 0 0 2.5-2.5v-3"
+                    />
+                  </svg>
+                </div>
+                <strong id="upload-title">Drop your video right here</strong>
+                <span id="upload-hint"
+                  >or
+                  <button
+                    type="button"
+                    class="browse-button"
+                    id="browse-button"
+                  >
+                    browse files
+                  </button>
+                  from your device</span
+                >
+                <span class="file-limit"
+                  >MP4, MOV, AVI or WEBM <i>·</i> Up to 500 MB</span
+                >
+              </div>
+              <div class="selected-file" id="selected-file" hidden>
+                <span class="file-chip-icon">▶</span>
+                <div class="selected-file-info">
+                  <strong id="file-name"></strong><span id="file-size"></span>
+                </div>
+                <button
+                  type="button"
+                  id="remove-file"
+                  class="remove-file"
+                  aria-label="Remove selected video"
+                >
+                  ×
+                </button>
+              </div>
+
+              <div class="studio-options">
+                <div class="option-heading">
+                  <span>MAKE IT YOURS</span><span>01 / 02</span>
+                </div>
+                <div class="control-grid">
+                  <label class="field-label"
+                    >Background<select id="background">
+                      <option value="gradient">Dreamy gradient</option>
+                      <option value="black">Studio black</option>
+                      <option value="original">Keep original</option>
+                    </select></label
+                  >
+                  <label class="field-label"
+                    >Export format<select id="format">
+                      <option value="mp4">MP4 video</option>
+                      <option value="webm">WebM video</option>
+                      <option value="gif">GIF loop</option>
+                    </select></label
+                  >
+                </div>
+                <div class="range-grid">
+                  <label class="range-label"
+                    ><span
+                      >Line glow <output id="thickness-value">4</output></span
+                    ><input
+                      id="thickness"
+                      type="range"
+                      min="1"
+                      max="10"
+                      value="4"
+                  /></label>
+                  <label class="range-label"
+                    ><span>Joint size <output id="joint-value">5</output></span
+                    ><input
+                      id="joint-radius"
+                      type="range"
+                      min="2"
+                      max="14"
+                      value="5"
+                  /></label>
+                  <label class="range-label"
+                    ><span
+                      >Motion detail
+                      <output id="visibility-value">0.30</output></span
+                    ><input
+                      id="visibility"
+                      type="range"
+                      min="0.1"
+                      max="0.9"
+                      value="0.3"
+                      step="0.05"
+                  /></label>
+                  <label class="range-label"
+                    ><span
+                      >People in frame
+                      <output id="people-value">4</output></span
+                    ><input id="people" type="range" min="1" max="10" value="4"
+                  /></label>
+                </div>
+              </div>
+              <div class="process-row">
+                <button
+                  type="button"
+                  id="process-button"
+                  class="button button-dark process-button"
+                  disabled
+                >
+                  <span id="process-label">Choose a video to begin</span
+                  ><span aria-hidden="true">↗</span></button
+                ><span class="privacy-note"
+                  ><span>◈</span> Your videos stay on this device</span
+                >
+              </div>
+              <div class="progress-panel" id="progress-panel" hidden>
+                <div class="progress-copy">
+                  <span id="progress-message">Uploading your video…</span
+                  ><strong id="progress-percent">0%</strong>
+                </div>
+                <div class="progress-track">
+                  <span id="progress-bar"></span>
+                </div>
+                <button type="button" class="cancel-link" id="cancel-button">
+                  Cancel this render
+                </button>
+              </div>
+              <div class="result-panel" id="result-panel" hidden>
+                <div class="result-title">
+                  <span class="result-check">✓</span>
+                  <div>
+                    <strong>Your motion is ready.</strong
+                    ><span id="result-meta"
+                      >Your finished animation is ready to preview.</span
+                    >
+                  </div>
+                </div>
+                <video id="result-video" controls playsinline></video>
+                <div class="result-actions">
+                  <a id="download-button" class="button button-dark" href="#"
+                    >Download animation <span aria-hidden="true">↓</span></a
+                  ><button
+                    type="button"
+                    id="new-video-button"
+                    class="button button-outline"
+                  >
+                    Create another
+                  </button>
+                </div>
+              </div>
+              <div
+                class="error-message"
+                id="error-message"
+                role="alert"
+                hidden
+              ></div>
+            </div>
+            <aside class="studio-aside">
+              <div class="aside-art">
+                <div class="aside-ring"></div>
+                <svg viewBox="0 0 160 190" fill="none" aria-hidden="true">
+                  <circle
+                    cx="81"
+                    cy="27"
+                    r="15"
+                    stroke="#fff"
+                    stroke-width="3"
+                  />
+                  <path
+                    d="m79 44-7 52 28 13m-27-44-31 16-17-20m48 5 31 16 24-19M72 96l-24 42-19 27m45-69 27 43 23 25"
+                    stroke="#fff"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <circle cx="72" cy="96" r="3" fill="#cffff5" />
+                  <circle cx="72" cy="73" r="3" fill="#cffff5" />
+                  <circle cx="103" cy="86" r="3" fill="#cffff5" /></svg
+                ><span class="aside-art-label">MOVEMENT STUDY <b>001</b></span>
+              </div>
+              <div class="aside-content">
+                <span class="aside-kicker">A LITTLE BIT OF AI</span>
+                <h3>Made from your<br />kind of magic.</h3>
+                <p>
+                  Our pose engine follows every step, stretch and spin — then
+                  traces it in light.
+                </p>
+                <div class="aside-facts">
+                  <div>
+                    <span>01</span>
+                    <p>Upload a clip<br /><small>Up to 500 MB</small></p>
+                  </div>
+                  <div>
+                    <span>02</span>
+                    <p>Choose your feel<br /><small>Three backdrops</small></p>
+                  </div>
+                  <div>
+                    <span>03</span>
+                    <p>Keep the moment<br /><small>MP4, WebM or GIF</small></p>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+          <p class="studio-footnote">
+            Processing happens on the computer running this studio. Keep this
+            page open while your animation is rendering.
+          </p>
+        </section>
+
+        <section class="how-section" id="how-it-works">
+          <div class="how-heading">
+            <div class="eyebrow">
+              <span class="eyebrow-dot"></span> SIMPLE AS A FIRST STEP
+            </div>
+            <h2>From real life<br />to <span>something unreal.</span></h2>
+          </div>
+          <div class="steps-grid">
+            <article class="step-card">
+              <span class="step-number">01</span>
+              <div class="step-icon step-icon-upload">↥</div>
+              <h3>Bring your clip</h3>
+              <p>
+                A dance, a stretch, a walk with your dog. If it moves, we can
+                trace it.
+              </p>
+              <span class="step-line"></span>
+            </article>
+            <article class="step-card">
+              <span class="step-number">02</span>
+              <div class="step-icon step-icon-tune">✳</div>
+              <h3>Find your style</h3>
+              <p>
+                Set the glow, pick a backdrop and turn the volume up on your own
+                idea.
+              </p>
+              <span class="step-line"></span>
+            </article>
+            <article class="step-card">
+              <span class="step-number">03</span>
+              <div class="step-icon step-icon-export">↗</div>
+              <h3>Take it with you</h3>
+              <p>
+                Preview your animation and export it as a video or a loopable
+                GIF.
+              </p>
+              <span class="step-line"></span>
+            </article>
+          </div>
+        </section>
+
+        <section class="closing-cta" id="about">
+          <div class="closing-orb"></div>
+          <span class="closing-kicker">A GOOD PLACE TO START</span>
+          <h2>Got a little<br />movement in you?</h2>
+          <a class="button button-light" href="#studio"
+            >Let's see it move <span aria-hidden="true">↗</span></a
+          ><span class="closing-star">✳</span>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <a class="brand" href="#top"
+          ><span class="brand-mark" aria-hidden="true"
+            ><i></i><i></i><i></i></span
+          ><span>mocap<span class="brand-light">studio</span></span></a
+        ><span>Built for the joy of making things.</span
+        ><a href="#top">Back to top ↑</a>
+      </footer>
+    </div>
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>
